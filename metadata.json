@@ -1,0 +1,6 @@
+{
+  "name": "AI Pantheon",
+  "description": "Explore forty divine artificial intelligences, compare their oracles in the Divine Duel, and login securely using Firebase Authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
